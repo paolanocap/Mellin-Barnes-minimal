@@ -1,0 +1,9 @@
+*.o
+.*swp
+libgamma.a
+usr/include/*
+usr/lib/*
+usr/share/*
+usr/lib64/*
+usr/bin/*
+temp/*
